@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #1D5B24;
+    text-align: center;
+}
+
+header {
+    background-color: #1D5B24;
+    padding: 20px 0;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+header ul li a:hover {
+    color: rgb(255, 255, 255);
+}
+
+.conteudo-principal {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+}
+
+.conteudo-principal h1 {
+    color: #1D5B24;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    font-size: 2.5em;
+}
+
+.formulario {
+    background: linear-gradient(180deg, #1D5B24, #1D5B24);
+    padding: 40px;
+    border-radius: 25px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 0 20px rgba(46, 204, 113, 0.3);
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario label {
+    color: black;
+    margin-top: 10px;
+}
+
+.formulario input,
+.formulario textarea {
+    margin-top: 5px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    background-color: #f3caff;
+}
+
+.formulario textarea {
+    resize: none;
+}
+
+.formulario button {
+    margin-top: 20px;
+    background-color: black;
+    color: #1D5B24;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formulario button:hover {
+    background-color: #1D5B24;
+    color: black;
+}
+
+footer {
+    background-color: #111;
+    padding: 40px;
+    font-size: 14px;
+    margin-top: 40px;
+    position: fixed; 
+    bottom: 0%;
+    width: 100%;
+}
+
+footer a {
+    color: #1D5B24;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}   
+
+@media (max-width: 768px) {
+    header ul {
+        gap: 15px;
+    }
+
+    .conteudo-principal h1 {
+        font-size: 2em;
+    }
+
+    .formulario {
+        width: 90%;
+        padding: 30px;
+    }
+
+    .formulario input,
+    .formulario textarea {
+        font-size: 14px;
+    }
+
+    .formulario button {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    header ul {
+        gap: 10px;
+    }
+
+    .conteudo-principal h1 {
+        font-size: 1.5em;
+    }
+
+    .formulario {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .formulario input,
+    .formulario textarea {
+        font-size: 12px;
+    }
+
+    .formulario button {
+        font-size: 12px;
+        padding: 6px;
+    }
+}

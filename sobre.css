@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #000;
+  color: #1D5B24;
+  text-align: center;
+}
+
+header {
+  background-color: #1D5B24;
+  padding: 40px 0;
+}
+
+header ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+header ul li a:hover {
+  color: rgb(255, 255, 255);
+}
+
+header ul li a.active {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.intro {
+  padding: 50px 20px;
+}
+
+.intro h1 {
+  font-family: 'Old English Text MT', cursive;
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.intro h2 {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.page-wrapper {
+  max-width: 900px;
+  margin: 40px auto 60px;
+  padding: 0 20px;
+}
+
+.page-title {
+  font-family: 'Old English Text MT', cursive;
+  color: #1D5B24;
+  font-size: 38px;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.content-card {
+  background: #212121;
+  border-radius: 18px;
+  padding: 28px 26px;
+  text-align: left;
+  line-height: 1.7;
+  color: #878787;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.content-card p + p {
+  margin-top: 14px;
+}
+
+footer {
+  background-color: #111;
+  padding: 70px;
+  font-size: 14px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  header ul {
+      gap: 20px;
+      flex-direction: column;
+  }
+
+  header ul li a {
+      font-size: 16px;
+  }
+
+  .intro h1 {
+      font-size: 30px; 
+  }
+
+  .intro h2 {
+      font-size: 24px; 
+  }
+
+  .page-wrapper {
+      margin: 20px;
+      padding: 0 10px;
+  }
+
+  .page-title {
+      font-size: 28px; 
+      text-align: center; 
+  }
+
+  .content-card {
+      padding: 20px;
+      margin-bottom: 20px;
+  }
+
+  footer {
+      padding: 20px 10px;
+      font-size: 12px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  header ul {
+      gap: 30px;
+      flex-direction: column;
+  }
+
+  header ul li a {
+      font-size: 17px;
+  }
+
+  .intro h1 {
+      font-size: 35px;
+  }
+
+  .intro h2 {
+      font-size: 26px;
+  }
+
+  .page-wrapper {
+      margin: 30px auto;
+      padding: 0 20px;
+  }
+
+  .page-title {
+      font-size: 32px; 
+      text-align: center;
+  }
+
+  .content-card {
+      padding: 25px;
+  }
+
+  footer {
+      padding: 40px 20px;
+      font-size: 13px;
+  }
+}
+
+
+@media (min-width: 1024px) {
+  .page-wrapper {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+  }
+
+  .page-title {
+      font-size: 38px;
+      text-align: left;
+  }
+
+  .content-card {
+      padding: 28px 26px;
+  }
+
+  footer {
+      padding: 70px;
+      font-size: 14px;
+  }
+}
